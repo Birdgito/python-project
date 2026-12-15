@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Password Strength Analyzer (simple version)
+Password Strength Analyzer
 
 Features:
   1. Check password length, complexity and uniqueness
@@ -140,7 +140,7 @@ def check_password(pw):
     return score, label, problems, tips
 
 
-# --------------------------------------------------------- suggestions ---- #
+# ---------------- suggestions ---- #
 
 def random_password(length=16):
     """Random password, har type ka kam se kam 1 character."""
